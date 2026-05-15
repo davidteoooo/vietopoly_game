@@ -1,0 +1,333 @@
+[
+  {
+    "id": "mp6j19xg_zc2sa",
+    "at": 1778825937796,
+    "type": "match_action",
+    "detail": {
+      "roomId": "A84JK",
+      "seq": 16,
+      "type": "BUY",
+      "source": "bot",
+      "actor": "Bot Rồng",
+      "phase": "jail"
+    }
+  },
+  {
+    "id": "mp6j15lq_b5pi9",
+    "at": 1778825932190,
+    "type": "match_action",
+    "detail": {
+      "roomId": "A84JK",
+      "seq": 15,
+      "type": "ROLL",
+      "source": "bot",
+      "actor": "Bot Rồng",
+      "phase": "decision"
+    }
+  },
+  {
+    "id": "mp6j12cz_weg7q",
+    "at": 1778825927987,
+    "type": "match_action",
+    "detail": {
+      "roomId": "A84JK",
+      "seq": 14,
+      "type": "END_TURN",
+      "source": "bot",
+      "actor": "Bot Cà Phê",
+      "phase": "roll"
+    }
+  },
+  {
+    "id": "mp6j0z3y_ydzvb",
+    "at": 1778825923774,
+    "type": "match_action",
+    "detail": {
+      "roomId": "A84JK",
+      "seq": 13,
+      "type": "ROLL",
+      "source": "bot",
+      "actor": "Bot Cà Phê",
+      "phase": "decision"
+    }
+  },
+  {
+    "id": "mp6j0x3l_lf6zc",
+    "at": 1778825921169,
+    "type": "match_action",
+    "detail": {
+      "roomId": "A84JK",
+      "seq": 12,
+      "type": "BUY",
+      "source": "human",
+      "actor": "i",
+      "phase": "roll"
+    }
+  },
+  {
+    "id": "mp6j0szz_vw72q",
+    "at": 1778825915855,
+    "type": "match_action",
+    "detail": {
+      "roomId": "A84JK",
+      "seq": 11,
+      "type": "ROLL",
+      "source": "human",
+      "actor": "i",
+      "phase": "decision"
+    }
+  },
+  {
+    "id": "mp6j0nkz_5x0m2",
+    "at": 1778825908835,
+    "type": "match_action",
+    "detail": {
+      "roomId": "A84JK",
+      "seq": 10,
+      "type": "END_TURN",
+      "source": "human",
+      "actor": "i",
+      "phase": "roll"
+    }
+  },
+  {
+    "id": "mp6ivqtc_5u8b1",
+    "at": 1778825679744,
+    "type": "match_action",
+    "detail": {
+      "roomId": "A84JK",
+      "seq": 9,
+      "type": "ROLL",
+      "source": "human",
+      "actor": "i",
+      "phase": "decision"
+    }
+  },
+  {
+    "id": "mp6ivi3w_jevze",
+    "at": 1778825668460,
+    "type": "match_action",
+    "detail": {
+      "roomId": "A84JK",
+      "seq": 8,
+      "type": "END_TURN",
+      "source": "bot",
+      "actor": "Bot Rồng",
+      "phase": "roll"
+    }
+  },
+  {
+    "id": "mp6ivev5_19med",
+    "at": 1778825664257,
+    "type": "match_action",
+    "detail": {
+      "roomId": "A84JK",
+      "seq": 7,
+      "type": "ROLL",
+      "source": "bot",
+      "actor": "Bot Rồng",
+      "phase": "decision"
+    }
+  },
+  {
+    "id": "mp6ivbmf_ja9nk",
+    "at": 1778825660055,
+    "type": "match_action",
+    "detail": {
+      "roomId": "A84JK",
+      "seq": 6,
+      "type": "BUY",
+      "source": "bot",
+      "actor": "Bot Cà Phê",
+      "phase": "roll"
+    }
+  },
+  {
+    "id": "mp6iv6yr_wpgwl",
+    "at": 1778825654019,
+    "type": "match_action",
+    "detail": {
+      "roomId": "A84JK",
+      "seq": 5,
+      "type": "ROLL",
+      "source": "bot",
+      "actor": "Bot Cà Phê",
+      "phase": "decision"
+    }
+  },
+  {
+    "id": "mp6iv4yg_td14f",
+    "at": 1778825651416,
+    "type": "match_action",
+    "detail": {
+      "roomId": "A84JK",
+      "seq": 4,
+      "type": "END_TURN",
+      "source": "human",
+      "actor": "i",
+      "phase": "roll"
+    }
+  },
+  {
+    "id": "mp6iux0t_f3vvk",
+    "at": 1778825641133,
+    "type": "match_action",
+    "detail": {
+      "roomId": "A84JK",
+      "seq": 3,
+      "type": "ROLL",
+      "source": "human",
+      "actor": "i",
+      "phase": "decision"
+    }
+  },
+  {
+    "id": "mp6isuxb_0vqru",
+    "at": 1778825545103,
+    "type": "match_action",
+    "detail": {
+      "roomId": "A84JK",
+      "seq": 2,
+      "type": "BUY",
+      "source": "human",
+      "actor": "i",
+      "phase": "roll"
+    }
+  },
+  {
+    "id": "mp6isojc_n6xl0",
+    "at": 1778825536824,
+    "type": "match_action",
+    "detail": {
+      "roomId": "A84JK",
+      "seq": 1,
+      "type": "ROLL",
+      "source": "human",
+      "actor": "i",
+      "phase": "decision"
+    }
+  },
+  {
+    "id": "mp6islok_kvpqu",
+    "at": 1778825533124,
+    "type": "admin_delete_room",
+    "detail": {
+      "roomId": "2YDTF"
+    }
+  },
+  {
+    "id": "mp6islok_wdl04",
+    "at": 1778825533124,
+    "type": "match_archived",
+    "detail": {
+      "roomId": "2YDTF",
+      "matchId": "2YDTF",
+      "status": "admin_delete",
+      "winner": null,
+      "actions": 0
+    }
+  },
+  {
+    "id": "mp6islbl_91puh",
+    "at": 1778825532657,
+    "type": "admin_delete_room",
+    "detail": {
+      "roomId": "S6UNE"
+    }
+  },
+  {
+    "id": "mp6islbl_fyzz4",
+    "at": 1778825532657,
+    "type": "match_archived",
+    "detail": {
+      "roomId": "S6UNE",
+      "matchId": "S6UNE",
+      "status": "admin_delete",
+      "winner": null,
+      "actions": 0
+    }
+  },
+  {
+    "id": "mp6iskmq_u2036",
+    "at": 1778825531762,
+    "type": "admin_delete_room",
+    "detail": {
+      "roomId": "FV65U"
+    }
+  },
+  {
+    "id": "mp6iskmq_m927k",
+    "at": 1778825531762,
+    "type": "match_archived",
+    "detail": {
+      "roomId": "FV65U",
+      "matchId": "FV65U",
+      "status": "admin_delete",
+      "winner": null,
+      "actions": 0
+    }
+  },
+  {
+    "id": "mp6isdwk_piaoy",
+    "at": 1778825523044,
+    "type": "match_started",
+    "detail": {
+      "roomId": "A84JK",
+      "by": "host"
+    }
+  },
+  {
+    "id": "mp6is86i_01lwb",
+    "at": 1778825515626,
+    "type": "room_joined",
+    "detail": {
+      "roomId": "A84JK",
+      "player": "i"
+    }
+  },
+  {
+    "id": "mp6is13y_wjcbf",
+    "at": 1778825506462,
+    "type": "room_created",
+    "detail": {
+      "roomId": "2YDTF",
+      "player": "i"
+    }
+  },
+  {
+    "id": "mp6is0oe_3ptla",
+    "at": 1778825505902,
+    "type": "room_created",
+    "detail": {
+      "roomId": "S6UNE",
+      "player": "i"
+    }
+  },
+  {
+    "id": "mp6is0hb_dizd2",
+    "at": 1778825505647,
+    "type": "room_created",
+    "detail": {
+      "roomId": "FV65U",
+      "player": "i"
+    }
+  },
+  {
+    "id": "mp6iru91_xbo1r",
+    "at": 1778825497573,
+    "type": "room_created",
+    "detail": {
+      "roomId": "A84JK",
+      "player": "i"
+    }
+  },
+  {
+    "id": "mp6iqewh_yl7wl",
+    "at": 1778825431025,
+    "type": "server_boot",
+    "detail": {
+      "version": "v2.0-system-upgrade-leaderboard-replay",
+      "pid": 12651
+    }
+  }
+]

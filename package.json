@@ -1,0 +1,37 @@
+{
+  "name": "vietopoly-full-source",
+  "version": "2.1.0",
+  "private": true,
+  "description": "Web board game Cờ Tỷ Phú Việt Nam - v2.1 domain/Vercel deployment ready with separated frontend/admin and Ubuntu realtime API.",
+  "type": "module",
+  "workspaces": [
+    "apps/client",
+    "apps/admin",
+    "apps/server",
+    "packages/rules-engine"
+  ],
+  "scripts": {
+    "dev": "concurrently -n GAME,ADMIN,SERVER -c cyan,yellow,magenta \"npm run dev -w apps/client\" \"npm run dev -w apps/admin\" \"npm run dev -w apps/server\"",
+    "dev:client": "npm run dev -w apps/client",
+    "dev:server": "npm run dev -w apps/server",
+    "build": "npm run build -w apps/client && npm run build -w apps/admin",
+    "start": "npm run start -w apps/server",
+    "test": "node packages/rules-engine/test/rules.test.js",
+    "check": "node --check apps/server/src/index.js && node --check packages/rules-engine/src/index.js && node --check apps/client/src/scenes/GameScene.js && node --check apps/admin/src/main.js",
+    "doctor": "node scripts/doctor.js",
+    "dev:game": "concurrently -n GAME,SERVER -c cyan,magenta \"npm run dev -w apps/client\" \"npm run dev -w apps/server\"",
+    "dev:admin": "npm run dev -w apps/admin",
+    "build:client": "npm run build -w apps/client",
+    "build:admin": "npm run build -w apps/admin",
+    "preview:client": "npm run preview -w apps/client",
+    "preview:admin": "npm run preview -w apps/admin",
+    "deploy:vercel:note": "node scripts/print-vercel-settings.js"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  },
+  "engines": {
+    "node": ">=16.14.0",
+    "npm": ">=8.0.0"
+  }
+}

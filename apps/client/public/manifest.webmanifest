@@ -1,0 +1,12 @@
+{
+  "name": "Vietopoly - Cờ Tỷ Phú Việt Nam",
+  "short_name": "Vietopoly",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#14213d",
+  "theme_color": "#ff9f1c",
+  "icons": [
+    { "src": "/icons/icon-192.svg", "sizes": "192x192", "type": "image/svg+xml" },
+    { "src": "/icons/icon-512.svg", "sizes": "512x512", "type": "image/svg+xml" }
+  ]
+}

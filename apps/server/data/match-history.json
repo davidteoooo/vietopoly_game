@@ -1,0 +1,245 @@
+[
+  {
+    "roomId": "2YDTF",
+    "matchId": "2YDTF",
+    "status": "admin_delete",
+    "winnerId": null,
+    "winnerName": null,
+    "turn": 0,
+    "round": 0,
+    "players": [
+      {
+        "id": "u_DbHJ_7",
+        "name": "i",
+        "isBot": false
+      }
+    ],
+    "actionCount": 0,
+    "replay": [],
+    "startedAt": null,
+    "endedAt": 1778825533124,
+    "lastLog": []
+  },
+  {
+    "roomId": "S6UNE",
+    "matchId": "S6UNE",
+    "status": "admin_delete",
+    "winnerId": null,
+    "winnerName": null,
+    "turn": 0,
+    "round": 0,
+    "players": [
+      {
+        "id": "u_DbHJ_7",
+        "name": "i",
+        "isBot": false
+      }
+    ],
+    "actionCount": 0,
+    "replay": [],
+    "startedAt": null,
+    "endedAt": 1778825532657,
+    "lastLog": []
+  },
+  {
+    "roomId": "FV65U",
+    "matchId": "FV65U",
+    "status": "admin_delete",
+    "winnerId": null,
+    "winnerName": null,
+    "turn": 0,
+    "round": 0,
+    "players": [
+      {
+        "id": "u_DbHJ_7",
+        "name": "i",
+        "isBot": false
+      }
+    ],
+    "actionCount": 0,
+    "replay": [],
+    "startedAt": null,
+    "endedAt": 1778825531762,
+    "lastLog": []
+  },
+  {
+    "roomId": "CNMQZ",
+    "matchId": "match_3vqz50",
+    "status": "admin_dashboard_end",
+    "winnerId": null,
+    "winnerName": null,
+    "turn": 13,
+    "round": 4,
+    "players": [
+      {
+        "id": "u_yroZE9",
+        "name": "hieu",
+        "cash": 1215,
+        "bankrupt": false,
+        "isBot": false,
+        "netWorth": 1558
+      },
+      {
+        "id": "u_4B7jVr",
+        "name": "dat",
+        "cash": 1135,
+        "bankrupt": false,
+        "isBot": false,
+        "netWorth": 1554
+      },
+      {
+        "id": "bot3",
+        "name": "Bot Cà Phê",
+        "cash": 1890,
+        "bankrupt": false,
+        "isBot": true,
+        "netWorth": 2065
+      },
+      {
+        "id": "bot4",
+        "name": "Bot Rồng",
+        "cash": 1640,
+        "bankrupt": false,
+        "isBot": true,
+        "netWorth": 1640
+      }
+    ],
+    "actionCount": 25,
+    "startedAt": 1778810547426,
+    "endedAt": 1778810818949,
+    "lastLog": [
+      "hieu nộp 160K cho Thuế xa xỉ.",
+      "Đến lượt dat.",
+      "dat tung 5 + 4 = 9, đến ô Kinh thành Huế.",
+      "Kinh thành Huế chưa có chủ. Giá mua 430K.",
+      "dat mua Kinh thành Huế với giá 430K.",
+      "Đến lượt Bot Cà Phê.",
+      "Bot Cà Phê tung 2 + 4 = 6, đến ô Biến Động.",
+      "Bot Cà Phê: Trúng hợp đồng quảng cáo, nhận 180K.",
+      "Đến lượt Bot Rồng.",
+      "Bot Rồng tung 3 + 1 = 4, đến ô Biến Động.",
+      "Bot Rồng: Bán hàng online thắng lớn, nhận 160K.",
+      "Đến lượt hieu."
+    ]
+  },
+  {
+    "roomId": "Y3TRU",
+    "matchId": "match_pozbj4",
+    "status": "admin_delete",
+    "winnerId": null,
+    "winnerName": null,
+    "turn": 10,
+    "round": 3,
+    "players": [
+      {
+        "id": "u_M0f9Um",
+        "name": "a",
+        "cash": 1840,
+        "bankrupt": false,
+        "isBot": false,
+        "netWorth": 1924
+      },
+      {
+        "id": "u_7-YI71",
+        "name": "a",
+        "cash": 1690,
+        "bankrupt": false,
+        "isBot": false,
+        "netWorth": 1851
+      },
+      {
+        "id": "bot3",
+        "name": "Bot Cà Phê",
+        "cash": 1470,
+        "bankrupt": false,
+        "isBot": true,
+        "netWorth": 1603
+      },
+      {
+        "id": "bot4",
+        "name": "Bot Rồng",
+        "cash": 1330,
+        "bankrupt": false,
+        "isBot": true,
+        "netWorth": 1519
+      }
+    ],
+    "actionCount": 20,
+    "startedAt": 1778803197599,
+    "endedAt": 1778810553446,
+    "lastLog": [
+      "Bot Rồng đang ở Nhà tù Cali. Còn 3 lượt bị giữ.",
+      "Bot Rồng trả 200K và được ra khỏi Nhà tù Cali ngay.",
+      "Bot Rồng tung 4 + 2 = 6, đến ô Bưu điện Sài Gòn.",
+      "Bưu điện Sài Gòn chưa có chủ. Giá mua 270K.",
+      "Bot Rồng mua Bưu điện Sài Gòn với giá 270K.",
+      "Đến lượt a.",
+      "a tung 5 + 4 = 9, đến ô Biến Động.",
+      "a đi qua Khởi hành và nhận 200K.",
+      "a: Di chuyển đến Chợ Bến Thành.",
+      "Chợ Bến Thành chưa có chủ. Giá mua 120K.",
+      "a mua Chợ Bến Thành với giá 120K.",
+      "Đến lượt a."
+    ]
+  },
+  {
+    "roomId": "U6YL8",
+    "matchId": "match_rve235",
+    "status": "admin_dashboard_end",
+    "winnerId": null,
+    "winnerName": null,
+    "turn": 5,
+    "round": 2,
+    "players": [
+      {
+        "id": "u_VQmIE0",
+        "name": "Bạn",
+        "cash": 1730,
+        "bankrupt": false,
+        "isBot": false,
+        "netWorth": 1905
+      },
+      {
+        "id": "u_ZLgnaK",
+        "name": "hieu",
+        "cash": 1610,
+        "bankrupt": false,
+        "isBot": false,
+        "netWorth": 1743
+      },
+      {
+        "id": "bot3",
+        "name": "Bot Cà Phê",
+        "cash": 1920,
+        "bankrupt": false,
+        "isBot": true,
+        "netWorth": 1920
+      },
+      {
+        "id": "bot4",
+        "name": "Bot Rồng",
+        "cash": 1570,
+        "bankrupt": false,
+        "isBot": true,
+        "netWorth": 1731
+      }
+    ],
+    "actionCount": 9,
+    "startedAt": 1778801965147,
+    "endedAt": 1778802086320,
+    "lastLog": [
+      "Cầu Vàng Bà Nà chưa có chủ. Giá mua 190K.",
+      "hieu mua Cầu Vàng Bà Nà với giá 190K.",
+      "Đến lượt Bot Cà Phê.",
+      "Bot Cà Phê tung 5 + 6 = 11, đến ô Lễ hội.",
+      "Bot Cà Phê tham gia Lễ hội và nhận 120K.",
+      "Đến lượt Bot Rồng.",
+      "Bot Rồng tung 4 + 6 = 10, đến ô Hồ Gươm.",
+      "Hồ Gươm chưa có chủ. Giá mua 230K.",
+      "Bot Rồng mua Hồ Gươm với giá 230K.",
+      "Đến lượt Bạn.",
+      "Bạn tung 2 + 4 = 6, đến ô Biến Động.",
+      "Bạn: Trúng hợp đồng quảng cáo, nhận 180K."
+    ]
+  }
+]

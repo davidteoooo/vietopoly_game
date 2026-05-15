@@ -1,0 +1,8 @@
+{
+  "buildCommand": "npm run build:admin",
+  "installCommand": "npm install --no-audit --no-fund",
+  "outputDirectory": "apps/admin/dist",
+  "rewrites": [
+    { "source": "/(.*)", "destination": "/index.html" }
+  ]
+}

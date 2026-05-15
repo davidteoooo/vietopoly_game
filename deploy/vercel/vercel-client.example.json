@@ -1,0 +1,8 @@
+{
+  "buildCommand": "npm run build:client",
+  "installCommand": "npm install --no-audit --no-fund",
+  "outputDirectory": "apps/client/dist",
+  "rewrites": [
+    { "source": "/(.*)", "destination": "/index.html" }
+  ]
+}
