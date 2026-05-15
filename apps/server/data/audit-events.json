@@ -1,5 +1,14 @@
 [
   {
+    "id": "mp6jnazj_zgfx8",
+    "at": 1778826965599,
+    "type": "server_boot",
+    "detail": {
+      "version": "v2.1-domain-vercel-ready",
+      "pid": 18941
+    }
+  },
+  {
     "id": "mp6j19xg_zc2sa",
     "at": 1778825937796,
     "type": "match_action",
